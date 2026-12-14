@@ -1,0 +1,46 @@
+services:
+  app:
+    build: .
+    env_file: .env
+    environment:
+      BIRI_DB_PATH: /data/biri.db
+      BIRI_HTTPS: '1'
+    volumes:
+      - data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready', timeout=5)"]
+      interval: 30s
+      timeout: 8s
+      retries: 3
+      start_period: 60s
+  proxy:
+    image: caddy:2-alpine
+    environment:
+      BIRI_DOMAIN: ${BIRI_DOMAIN:?Set BIRI_DOMAIN in .env}
+    ports: ['80:80', '443:443', '443:443/udp']
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+    restart: unless-stopped
+  backup:
+    build: .
+    environment:
+      BIRI_DB_PATH: /data/biri.db
+    volumes:
+      - data:/data
+      - backups:/backups
+    command: [python, deploy/backup_loop.py]
+    depends_on:
+      app:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  data:
+  backups:
+  caddy_data:
+  caddy_config:

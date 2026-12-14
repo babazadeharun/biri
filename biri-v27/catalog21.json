@@ -1,0 +1,631 @@
+{
+  "items": [
+    {
+      "service": "DJ və musiqi",
+      "name": "DJ",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "DJ və musiqi",
+      "name": "Canlı musiqi",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "DJ və musiqi",
+      "name": "Musiqi qrupu",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "DJ və musiqi",
+      "name": "Saksafonçu",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Müğənnilər",
+      "name": "Müğənni",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Müğənnilər",
+      "name": "Vokal qrupu",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Foto və video",
+      "name": "Fotoqraf",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Foto və video",
+      "name": "Videoqraf",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Foto və video",
+      "name": "Dron çəkilişi",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Foto və video",
+      "name": "Video montaj",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Dekorasiya",
+      "name": "Dekorator",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Dekorasiya",
+      "name": "Floristika",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Dekorasiya",
+      "name": "Şar dekoru",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Dekorasiya",
+      "name": "Fotozona",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Məkanlar",
+      "name": "Restoran",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Məkanlar",
+      "name": "Şadlıq sarayı",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Məkanlar",
+      "name": "Hotel",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Məkanlar",
+      "name": "Villa",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Məkanlar",
+      "name": "Banket zalı",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Uşaq əyləncələri",
+      "name": "Animator",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Uşaq əyləncələri",
+      "name": "Kloun",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Uşaq əyləncələri",
+      "name": "Maskot",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Uşaq əyləncələri",
+      "name": "Sehrbaz",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Uşaq əyləncələri",
+      "name": "Köpük şousu",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Uşaq əyləncələri",
+      "name": "Üz boyama",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Uşaq əyləncələri",
+      "name": "Kukla teatrı",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Uşaq əyləncələri",
+      "name": "Elmi şou",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Şou proqramları",
+      "name": "Aparıcı",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Şou proqramları",
+      "name": "Rəqqas",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Şou proqramları",
+      "name": "Rəqs qrupu",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Şou proqramları",
+      "name": "İllüzionist",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Texniki təminat",
+      "name": "Səs sistemi",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Texniki təminat",
+      "name": "İşıq sistemi",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Texniki təminat",
+      "name": "LED ekran",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Texniki təminat",
+      "name": "Səhnə",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Catering və tort",
+      "name": "Tort",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Catering və tort",
+      "name": "Catering",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Catering və tort",
+      "name": "Furşet",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Catering və tort",
+      "name": "Mobil bar",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Tədbir təşkilatçılığı",
+      "name": "Event management",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Tədbir təşkilatçılığı",
+      "name": "Toy təşkilatçısı",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Tədbir təşkilatçılığı",
+      "name": "Koordinator",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Gözəllik və stil",
+      "name": "Vizajist",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Gözəllik və stil",
+      "name": "Saç stilisti",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Gözəllik və stil",
+      "name": "Gəlinlik",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Nəqliyyat",
+      "name": "Toy avtomobili",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Nəqliyyat",
+      "name": "VIP transfer",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Hədiyyə və aksesuarlar",
+      "name": "Dəvətnamə",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Hədiyyə və aksesuarlar",
+      "name": "Suvenir",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    },
+    {
+      "service": "Hədiyyə və aksesuarlar",
+      "name": "Fərdi hədiyyə",
+      "aliases": [],
+      "questions": [
+        "Tədbirin növü nədir?",
+        "Qonaq sayı və məkan hansıdır?",
+        "Xüsusi tələbləriniz və büdcəniz nədir?"
+      ]
+    }
+  ],
+  "regions": {
+    "Bakı": [
+      "Binəqədi",
+      "Xətai",
+      "Xəzər",
+      "Qaradağ",
+      "Nərimanov",
+      "Nəsimi",
+      "Nizami",
+      "Pirallahı",
+      "Sabunçu",
+      "Səbail",
+      "Suraxanı",
+      "Yasamal",
+      "Biləcəri",
+      "Binə",
+      "Hövsan",
+      "Mərdəkan",
+      "Buzovna",
+      "Şüvəlan",
+      "Zabrat",
+      "Bakıxanov",
+      "Əmircan",
+      "Lökbatan",
+      "Qaraçuxur",
+      "Yeni Günəşli",
+      "Balaxanı",
+      "Maştağa",
+      "Nardaran",
+      "Kürdəxanı"
+    ],
+    "Gəncə": [
+      "Kəpəz",
+      "Nizami"
+    ],
+    "Sumqayıt": [
+      "Corat",
+      "Hacı Zeynalabdin"
+    ],
+    "Mingəçevir": [],
+    "Şirvan": [],
+    "Naftalan": [],
+    "Naxçıvan": [],
+    "Xankəndi": [],
+    "Abşeron": [
+      "Xırdalan",
+      "Masazır",
+      "Mehdiabad",
+      "Saray",
+      "Novxanı",
+      "Fatmayı",
+      "Görədil",
+      "Məmmədli",
+      "Digah",
+      "Ceyranbatan",
+      "Hökməli",
+      "Qobu",
+      "Güzdək"
+    ],
+    "Ağcabədi": [],
+    "Ağdam": [],
+    "Ağdaş": [],
+    "Ağdərə": [],
+    "Ağstafa": [],
+    "Ağsu": [],
+    "Astara": [],
+    "Babək": [],
+    "Balakən": [],
+    "Beyləqan": [],
+    "Bərdə": [],
+    "Biləsuvar": [],
+    "Cəbrayıl": [],
+    "Cəlilabad": [],
+    "Culfa": [],
+    "Daşkəsən": [],
+    "Füzuli": [],
+    "Gədəbəy": [],
+    "Goranboy": [],
+    "Göyçay": [],
+    "Göygöl": [],
+    "Hacıqabul": [],
+    "İmişli": [],
+    "İsmayıllı": [],
+    "Kəlbəcər": [],
+    "Kəngərli": [],
+    "Kürdəmir": [],
+    "Laçın": [],
+    "Lerik": [],
+    "Lənkəran": [],
+    "Masallı": [],
+    "Neftçala": [],
+    "Oğuz": [],
+    "Ordubad": [],
+    "Qax": [],
+    "Qazax": [],
+    "Qəbələ": [],
+    "Qobustan": [],
+    "Quba": [],
+    "Qubadlı": [],
+    "Qusar": [],
+    "Saatlı": [],
+    "Sabirabad": [],
+    "Salyan": [],
+    "Samux": [],
+    "Sədərək": [],
+    "Siyəzən": [],
+    "Şabran": [],
+    "Şahbuz": [],
+    "Şamaxı": [],
+    "Şəki": [],
+    "Şəmkir": [],
+    "Şərur": [],
+    "Şuşa": [],
+    "Tərtər": [],
+    "Tovuz": [],
+    "Ucar": [],
+    "Xaçmaz": [],
+    "Xızı": [],
+    "Xocalı": [],
+    "Xocavənd": [],
+    "Yardımlı": [],
+    "Yevlax": [],
+    "Zaqatala": [],
+    "Zəngilan": [],
+    "Zərdab": [],
+    "Digər": []
+  }
+}

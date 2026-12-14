@@ -1,0 +1,7 @@
+const CACHE='biri-v25-static-1';
+const ASSETS=['/offline.html','/style.css','/v20.css','/mark.png','/icon-192.png','/icon-512.png','/manifest.webmanifest'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('biri-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.pathname.startsWith('/api/')||u.pathname.startsWith('/admin'))return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match('/offline.html')));return;}if(!ASSETS.includes(u.pathname)&&!/^\/(p[0-9]\.jpg|app\.js|v[0-9]+\.js|v16\.css)$/.test(u.pathname))return;e.respondWith(caches.open(CACHE).then(async c=>{const hit=await c.match(e.request);if(hit)return hit;const r=await fetch(e.request);if(r.ok)await c.put(e.request,r.clone());return r;}));});
+self.addEventListener('push',e=>{e.waitUntil(self.registration.showNotification('BIRI',{body:'Yeni bildirişiniz var.',icon:'/icon-192.png',tag:'biri-notice',data:{url:'/'}}));});
+self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(list=>list.find(c=>new URL(c.url).origin===location.origin)?.focus()||clients.openWindow('/')));});

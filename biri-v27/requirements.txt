@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+Pillow>=10.4
+
+pywebpush>=2,<3
+
+psycopg[binary]>=3.2,<4
